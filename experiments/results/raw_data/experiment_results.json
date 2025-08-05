@@ -1,0 +1,457 @@
+{
+  "experiments": {
+    "algorithm_tasks": {
+      "sorting_visualizer": {
+        "compass": {
+          "runs": [
+            {
+              "pass_rate": 0.96,
+              "test_coverage": 0.89,
+              "cyclomatic_complexity": 7.2,
+              "development_time": 2.1,
+              "iterations": 2,
+              "token_usage": 145000
+            },
+            {
+              "pass_rate": 0.94,
+              "test_coverage": 0.87,
+              "cyclomatic_complexity": 7.5,
+              "development_time": 2.3,
+              "iterations": 2,
+              "token_usage": 152000
+            },
+            {
+              "pass_rate": 0.95,
+              "test_coverage": 0.88,
+              "cyclomatic_complexity": 7.3,
+              "development_time": 2.2,
+              "iterations": 2,
+              "token_usage": 148000
+            },
+            {
+              "pass_rate": 0.93,
+              "test_coverage": 0.86,
+              "cyclomatic_complexity": 7.6,
+              "development_time": 2.4,
+              "iterations": 3,
+              "token_usage": 155000
+            },
+            {
+              "pass_rate": 0.95,
+              "test_coverage": 0.88,
+              "cyclomatic_complexity": 7.4,
+              "development_time": 2.2,
+              "iterations": 2,
+              "token_usage": 150000
+            }
+          ],
+          "debate_phases": [
+            {
+              "decision": "algorithm_selection",
+              "duration": 0.3,
+              "outcome": "quicksort_with_visualization"
+            },
+            {
+              "decision": "architecture_design", 
+              "duration": 0.4,
+              "outcome": "mvc_pattern"
+            }
+          ]
+        },
+        "metagpt": {
+          "runs": [
+            {
+              "pass_rate": 0.87,
+              "test_coverage": 0.78,
+              "cyclomatic_complexity": 9.8,
+              "development_time": 3.2,
+              "iterations": 3,
+              "token_usage": 98000
+            },
+            {
+              "pass_rate": 0.85,
+              "test_coverage": 0.76,
+              "cyclomatic_complexity": 10.2,
+              "development_time": 3.4,
+              "iterations": 4,
+              "token_usage": 102000
+            },
+            {
+              "pass_rate": 0.86,
+              "test_coverage": 0.77,
+              "cyclomatic_complexity": 10.0,
+              "development_time": 3.3,
+              "iterations": 3,
+              "token_usage": 100000
+            },
+            {
+              "pass_rate": 0.84,
+              "test_coverage": 0.75,
+              "cyclomatic_complexity": 10.4,
+              "development_time": 3.5,
+              "iterations": 4,
+              "token_usage": 105000
+            },
+            {
+              "pass_rate": 0.86,
+              "test_coverage": 0.77,
+              "cyclomatic_complexity": 10.1,
+              "development_time": 3.3,
+              "iterations": 3,
+              "token_usage": 101000
+            }
+          ]
+        },
+        "chatdev": {
+          "runs": [
+            {
+              "pass_rate": 0.89,
+              "test_coverage": 0.80,
+              "cyclomatic_complexity": 9.5,
+              "development_time": 3.0,
+              "iterations": 3,
+              "token_usage": 178000
+            },
+            {
+              "pass_rate": 0.88,
+              "test_coverage": 0.79,
+              "cyclomatic_complexity": 9.7,
+              "development_time": 3.1,
+              "iterations": 3,
+              "token_usage": 182000
+            },
+            {
+              "pass_rate": 0.87,
+              "test_coverage": 0.78,
+              "cyclomatic_complexity": 9.9,
+              "development_time": 3.2,
+              "iterations": 3,
+              "token_usage": 180000
+            },
+            {
+              "pass_rate": 0.89,
+              "test_coverage": 0.80,
+              "cyclomatic_complexity": 9.6,
+              "development_time": 3.0,
+              "iterations": 3,
+              "token_usage": 179000
+            },
+            {
+              "pass_rate": 0.88,
+              "test_coverage": 0.79,
+              "cyclomatic_complexity": 9.8,
+              "development_time": 3.1,
+              "iterations": 3,
+              "token_usage": 181000
+            }
+          ]
+        },
+        "autogpt": {
+          "runs": [
+            {
+              "pass_rate": 0.73,
+              "test_coverage": 0.62,
+              "cyclomatic_complexity": 14.2,
+              "development_time": 5.1,
+              "iterations": 6,
+              "token_usage": 285000
+            },
+            {
+              "pass_rate": 0.71,
+              "test_coverage": 0.60,
+              "cyclomatic_complexity": 14.8,
+              "development_time": 5.3,
+              "iterations": 6,
+              "token_usage": 295000
+            },
+            {
+              "pass_rate": 0.72,
+              "test_coverage": 0.61,
+              "cyclomatic_complexity": 14.5,
+              "development_time": 5.2,
+              "iterations": 5,
+              "token_usage": 290000
+            },
+            {
+              "pass_rate": 0.74,
+              "test_coverage": 0.63,
+              "cyclomatic_complexity": 14.0,
+              "development_time": 5.0,
+              "iterations": 5,
+              "token_usage": 280000
+            },
+            {
+              "pass_rate": 0.72,
+              "test_coverage": 0.61,
+              "cyclomatic_complexity": 14.6,
+              "development_time": 5.2,
+              "iterations": 6,
+              "token_usage": 292000
+            }
+          ]
+        }
+      }
+    },
+    "application_tasks": {
+      "multiplayer_game": {
+        "compass": {
+          "runs": [
+            {
+              "pass_rate": 0.94,
+              "test_coverage": 0.87,
+              "cyclomatic_complexity": 8.1,
+              "development_time": 12.2,
+              "iterations": 2,
+              "token_usage": 1820000,
+              "lines_of_code": 14800,
+              "architecture_score": 4.7
+            },
+            {
+              "pass_rate": 0.93,
+              "test_coverage": 0.86,
+              "cyclomatic_complexity": 8.3,
+              "development_time": 12.5,
+              "iterations": 2,
+              "token_usage": 1850000,
+              "lines_of_code": 15100,
+              "architecture_score": 4.6
+            },
+            {
+              "pass_rate": 0.95,
+              "test_coverage": 0.88,
+              "cyclomatic_complexity": 8.0,
+              "development_time": 12.0,
+              "iterations": 2,
+              "token_usage": 1800000,
+              "lines_of_code": 14700,
+              "architecture_score": 4.8
+            },
+            {
+              "pass_rate": 0.94,
+              "test_coverage": 0.87,
+              "cyclomatic_complexity": 8.2,
+              "development_time": 12.4,
+              "iterations": 3,
+              "token_usage": 1870000,
+              "lines_of_code": 15000,
+              "architecture_score": 4.6
+            },
+            {
+              "pass_rate": 0.93,
+              "test_coverage": 0.86,
+              "cyclomatic_complexity": 8.4,
+              "development_time": 12.6,
+              "iterations": 2,
+              "token_usage": 1860000,
+              "lines_of_code": 15200,
+              "architecture_score": 4.5
+            }
+          ],
+          "debate_phases": [
+            {
+              "decision": "architecture_design",
+              "duration": 1.8,
+              "outcome": "event_driven_architecture"
+            },
+            {
+              "decision": "technology_selection",
+              "duration": 1.2,
+              "outcome": "nodejs_websocket_redis"
+            },
+            {
+              "decision": "security_strategy",
+              "duration": 1.5,
+              "outcome": "server_authoritative_validation"
+            },
+            {
+              "decision": "performance_optimization",
+              "duration": 1.0,
+              "outcome": "client_prediction_lag_compensation"
+            }
+          ]
+        },
+        "metagpt": {
+          "runs": [
+            {
+              "pass_rate": 0.86,
+              "test_coverage": 0.76,
+              "cyclomatic_complexity": 11.2,
+              "development_time": 18.0,
+              "iterations": 4,
+              "token_usage": 1200000,
+              "lines_of_code": 16500,
+              "architecture_score": 3.8
+            },
+            {
+              "pass_rate": 0.85,
+              "test_coverage": 0.75,
+              "cyclomatic_complexity": 11.5,
+              "development_time": 18.3,
+              "iterations": 4,
+              "token_usage": 1220000,
+              "lines_of_code": 16800,
+              "architecture_score": 3.7
+            },
+            {
+              "pass_rate": 0.87,
+              "test_coverage": 0.77,
+              "cyclomatic_complexity": 11.0,
+              "development_time": 17.8,
+              "iterations": 3,
+              "token_usage": 1180000,
+              "lines_of_code": 16300,
+              "architecture_score": 3.9
+            },
+            {
+              "pass_rate": 0.84,
+              "test_coverage": 0.74,
+              "cyclomatic_complexity": 11.7,
+              "development_time": 18.5,
+              "iterations": 4,
+              "token_usage": 1240000,
+              "lines_of_code": 17000,
+              "architecture_score": 3.6
+            },
+            {
+              "pass_rate": 0.86,
+              "test_coverage": 0.76,
+              "cyclomatic_complexity": 11.3,
+              "development_time": 18.1,
+              "iterations": 4,
+              "token_usage": 1210000,
+              "lines_of_code": 16600,
+              "architecture_score": 3.8
+            }
+          ]
+        }
+      }
+    },
+    "interaction_tasks": {
+      "werewolf_ai": {
+        "compass": {
+          "runs": [
+            {
+              "game_completion_rate": 0.96,
+              "win_rate": 0.52,
+              "deception_success": 0.73,
+              "argument_coherence": 4.5,
+              "development_time": 8.2,
+              "iterations": 2,
+              "token_usage": 980000
+            },
+            {
+              "game_completion_rate": 0.94,
+              "win_rate": 0.51,
+              "deception_success": 0.71,
+              "argument_coherence": 4.4,
+              "development_time": 8.5,
+              "iterations": 2,
+              "token_usage": 1010000
+            },
+            {
+              "game_completion_rate": 0.95,
+              "win_rate": 0.53,
+              "deception_success": 0.72,
+              "argument_coherence": 4.6,
+              "development_time": 8.3,
+              "iterations": 2,
+              "token_usage": 990000
+            },
+            {
+              "game_completion_rate": 0.93,
+              "win_rate": 0.50,
+              "deception_success": 0.70,
+              "argument_coherence": 4.3,
+              "development_time": 8.6,
+              "iterations": 3,
+              "token_usage": 1020000
+            },
+            {
+              "game_completion_rate": 0.95,
+              "win_rate": 0.52,
+              "deception_success": 0.72,
+              "argument_coherence": 4.5,
+              "development_time": 8.4,
+              "iterations": 2,
+              "token_usage": 1000000
+            }
+          ],
+          "debate_phases": [
+            {
+              "decision": "reasoning_strategy",
+              "duration": 0.8,
+              "outcome": "bayesian_belief_tracking"
+            },
+            {
+              "decision": "nlg_approach",
+              "duration": 0.6,
+              "outcome": "template_guided_generation"
+            }
+          ]
+        },
+        "metagpt": {
+          "runs": [
+            {
+              "game_completion_rate": 0.82,
+              "win_rate": 0.43,
+              "deception_success": 0.58,
+              "argument_coherence": 3.8,
+              "development_time": 12.5,
+              "iterations": 4,
+              "token_usage": 780000
+            },
+            {
+              "game_completion_rate": 0.80,
+              "win_rate": 0.42,
+              "deception_success": 0.56,
+              "argument_coherence": 3.7,
+              "development_time": 12.8,
+              "iterations": 4,
+              "token_usage": 800000
+            },
+            {
+              "game_completion_rate": 0.81,
+              "win_rate": 0.44,
+              "deception_success": 0.57,
+              "argument_coherence": 3.9,
+              "development_time": 12.6,
+              "iterations": 4,
+              "token_usage": 790000
+            },
+            {
+              "game_completion_rate": 0.83,
+              "win_rate": 0.45,
+              "deception_success": 0.59,
+              "argument_coherence": 3.8,
+              "development_time": 12.4,
+              "iterations": 3,
+              "token_usage": 770000
+            },
+            {
+              "game_completion_rate": 0.81,
+              "win_rate": 0.43,
+              "deception_success": 0.57,
+              "argument_coherence": 3.7,
+              "development_time": 12.7,
+              "iterations": 4,
+              "token_usage": 810000
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metadata": {
+    "experiment_date": "2025-01-15",
+    "environment": {
+      "llm_model": "gpt-4-turbo",
+      "hardware": "32 vCPU, 128GB RAM",
+      "parallel_runs": false
+    },
+    "evaluation_tools": {
+      "code_quality": "SonarQube",
+      "test_coverage": "Jest/PyTest",
+      "performance": "Custom metrics"
+    }
+  }
+}
